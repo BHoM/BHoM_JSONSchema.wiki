@@ -4,6 +4,7 @@ The release of schemas needs to include a tweak of the actual JSON files as all 
 1. Run the BHoM alpha installer
 1. Clone and compile repos included in BHoM_JSONSchema but not included in the BHoM_Installer. For a list of repos included in Json schemas, please see [Included repositories](https://github.com/BHoM/BHoM_JSONSchema/blob/develop/Included-repositories.txt). At the time of writing this this is:
    - BHoM/dKop_Toolkit
+   - BHoM/Test_Toolkit
 1. Clone and build the [JSONSchema_Toolkit](https://github.com/BHoM/JSONSchema_Toolkit) (develop branch)
 1. Clone the BHoM_JSONSchema repo (develop branch)
 1. Create a branch matching your release (for example v8.3)
