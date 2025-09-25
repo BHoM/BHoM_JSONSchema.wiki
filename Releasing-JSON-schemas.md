@@ -1,7 +1,7 @@
 For each Beta release of the BHoM the Json schemas should be released by the following steps.
 The release of schemas needs to include a tweak of the actual JSON files as all refs needs to be updated to point on the new frozen versions. For more information about this, please see [the documentation](https://bhom.xyz/documentation/BHoM_oM/JSONSchema/#releases)
 
-1. Run the BHoM beta installer (Open source)
+1. Run the BHoM alpha installer
 1. Clone and compile repos included in BHoM_JSONSchema but not included in the BHoM_Installer. For a list of repos included in Json schemas, please see [Included repositories](https://github.com/BHoM/BHoM_JSONSchema/blob/develop/Included-repositories.txt). At the time of writing this this is:
    - BHoM/dKop_Toolkit
 1. Clone and build the [JSONSchema_Toolkit](https://github.com/BHoM/JSONSchema_Toolkit) (develop branch)
